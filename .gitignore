@@ -1,0 +1,32 @@
+# ---- Secrets: never commit any of these ----
+.env
+.env.*
+!.env.example
+auth_state.json
+cookies.json
+session.json
+*storage_state*.json
+*.auth.json
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# ---- Playwright ----
+test-results/
+playwright-report/
+
+# ---- Raw inspection output (local only; commit only sanitized fixtures) ----
+tests/fixtures/raw/
+
+# ---- Logs ----
+*.log
