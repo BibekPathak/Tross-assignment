@@ -9,7 +9,7 @@ information as structured JSON.
 ## Status
 
 - [x] Repo scaffold
-- [ ] URL validation
+- [x] URL validation
 - [ ] Pydantic models
 - [ ] Extractor protocol
 - [ ] `generate_auth_state.py`
